@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap');
+
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bark:#2C1A0E;--bark2:#3d2412;--bark3:#5c3520;
+  --terra:#8B4513;--terra2:#A0522D;--terra3:#c4714a;
+  --clay:#C49A6C;--clay2:#d4b896;--sand:#EDE0D0;--cream:#FAF6F0;
+  --sage:#4a7c59;--sage2:#6a9e78;--sage3:#95c4a0;
+  --gold:#B8860B;--gold2:#DAA520;--gold3:#f0c040;
+  --glass:rgba(255,255,255,0.06);--glass2:rgba(255,255,255,0.11);
+  --gb:rgba(255,255,255,0.12);--gb2:rgba(255,255,255,0.22);
+  --text:#FAF6F0;--muted:rgba(250,246,240,0.55);--soft:rgba(250,246,240,0.8);
+}
+body{
+  font-family:'Outfit',sans-serif;
+  background:var(--bark);
+  color:var(--text);
+  overflow-x:hidden;
+  min-height:100vh;
+}

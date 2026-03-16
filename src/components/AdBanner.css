@@ -1,0 +1,25 @@
+.ad-banner { position: relative; z-index: 150; overflow: hidden; height: 440px; }
+.ad-track { display: flex; height: 100%; transition: transform 0.95s cubic-bezier(0.77, 0, 0.18, 1); }
+.ad-slide { min-width: 100%; height: 100%; position: relative; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.ad-glow { position: absolute; inset: 0; pointer-events: none; }
+.ad-content { position: relative; z-index: 2; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 4rem; padding: 0 6rem; width: 100%; }
+.ad-eyebrow { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 10px; letter-spacing: 2.5px; text-transform: uppercase; margin-bottom: 0.9rem; padding: 6px 16px; border-radius: 20px; font-weight: 600; }
+.ad-h { font-family: 'Playfair Display', serif; font-size: clamp(28px, 3.5vw, 48px); font-weight: 700; line-height: 1.08; margin-bottom: 1rem; color: #FAF6F0; }
+.ad-p { font-size: 13px; line-height: 1.85; margin-bottom: 1.6rem; font-weight: 300; max-width: 380px; color: rgba(250, 246, 240, 0.65); }
+.ad-sub { font-size: 11px; color: rgba(250, 246, 240, 0.4); letter-spacing: 1px; }
+.ad-cta { display: inline-flex; align-items: center; gap: 0.5rem; padding: 12px 28px; border-radius: 30px; font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; font-weight: 600; cursor: pointer; border: none; font-family: 'Outfit', sans-serif; transition: all 0.25s; }
+.ad-cta:hover { transform: translateY(-2px) scale(1.03); filter: brightness(1.12); }
+.ad-right { display: flex; align-items: center; justify-content: center; }
+.ad-imgbox { width: 300px; height: 300px; border-radius: 50%; overflow: hidden; border: 2px solid rgba(255, 255, 255, 0.14); animation: adFloat 3.5s ease-in-out infinite; box-shadow: 0 0 60px rgba(139, 69, 19, 0.4); }
+.ad-imgbox img { width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 0.4s; }
+.ad-imgbox img.loaded { opacity: 1; }
+@keyframes adFloat { 0%, 100% { transform: translateY(0) rotate(-1deg); } 50% { transform: translateY(-14px) rotate(1deg); } }
+.ad-dots { position: absolute; bottom: 20px; left: 50%; transform: translateX(-50%); display: flex; gap: 0.5rem; z-index: 10; }
+.ad-dot { width: 6px; height: 6px; border-radius: 50%; background: rgba(255, 255, 255, 0.28); transition: all 0.4s; cursor: pointer; border: none; padding: 0; }
+.ad-dot.on { width: 28px; border-radius: 3px; background: rgba(255, 255, 255, 0.8); }
+.ad-arr { position: absolute; top: 50%; transform: translateY(-50%); z-index: 10; width: 42px; height: 42px; border-radius: 50%; background: rgba(44, 26, 14, 0.4); border: 1px solid rgba(255, 255, 255, 0.16); backdrop-filter: blur(12px); cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 18px; transition: all 0.22s; color: #fff; }
+.ad-arr:hover { background: rgba(44, 26, 14, 0.7); transform: translateY(-50%) scale(1.1); }
+.ad-prev { left: 22px; } .ad-next { right: 22px; }
+.ad-progress { position: absolute; bottom: 0; left: 0; height: 3px; background: linear-gradient(90deg, var(--terra), var(--gold2), var(--sage2)); z-index: 10; border-radius: 0 2px 2px 0; width: 0; }
+@keyframes adProgress { from { width: 0; } to { width: 100%; } }
+.ad-progress.running { animation: adProgress 4.8s linear forwards; }

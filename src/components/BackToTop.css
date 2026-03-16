@@ -1,0 +1,10 @@
+.btt { position: fixed; bottom: 2rem; left: 2rem; z-index: 998; cursor: pointer; opacity: 0; transform: translateY(20px) scale(0.8); transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1); pointer-events: none; }
+.btt.vis { opacity: 1; transform: translateY(0) scale(1); pointer-events: all; }
+.btt-btn { width: 52px; height: 52px; border-radius: 50%; background: linear-gradient(135deg, var(--bark2), var(--terra), var(--terra2)); border: 1px solid rgba(196, 154, 108, 0.3); display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 28px rgba(139, 69, 19, 0.4); transition: all 0.25s; position: relative; overflow: hidden; }
+.btt-btn:hover { transform: translateY(-4px) scale(1.08); box-shadow: 0 14px 40px rgba(139, 69, 19, 0.55); }
+.btt-arrow { font-size: 18px; color: #fff; animation: bttBounce 2s ease-in-out infinite; }
+@keyframes bttBounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+.btt-ring { position: absolute; inset: -3px; border-radius: 50%; border: 2px solid rgba(196, 154, 108, 0.3); animation: bttRing 2.5s ease-in-out infinite; }
+@keyframes bttRing { 0%, 100% { opacity: 0.4; transform: scale(1); } 50% { opacity: 0.9; transform: scale(1.12); } }
+.btt-label { position: absolute; left: 60px; background: rgba(44, 26, 14, 0.92); backdrop-filter: blur(12px); border: 1px solid rgba(196, 154, 108, 0.3); color: var(--clay2); font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; padding: 6px 14px; border-radius: 20px; white-space: nowrap; opacity: 0; transform: translateX(-8px); transition: all 0.25s; pointer-events: none; font-weight: 500; font-family: 'Outfit', sans-serif; }
+.btt:hover .btt-label { opacity: 1; transform: translateX(0); }

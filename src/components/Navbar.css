@@ -1,0 +1,85 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 299;
+  background: rgba(44, 26, 14, 0.75);
+  backdrop-filter: blur(28px);
+  -webkit-backdrop-filter: blur(28px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+  padding: 0 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 68px;
+}
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  background: linear-gradient(135deg, var(--clay), var(--gold2), var(--sage3));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  cursor: pointer;
+}
+.navlinks { display: flex; gap: 2rem; }
+.navlinks a {
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--muted);
+  cursor: pointer;
+  text-decoration: none;
+  transition: color 0.2s;
+  position: relative;
+  padding-bottom: 4px;
+}
+.navlinks a::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0;
+  width: 0; height: 1px;
+  background: var(--clay2);
+  transition: width 0.25s;
+}
+.navlinks a:hover { color: var(--text); }
+.navlinks a:hover::after, .navlinks a.nav-act::after { width: 100%; }
+.navlinks a.nav-act { color: var(--clay2); }
+.navr { display: flex; align-items: center; gap: 0.8rem; }
+.nicn {
+  width: 36px; height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--gb);
+  background: var(--glass);
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer; font-size: 15px;
+  transition: all 0.2s;
+  backdrop-filter: blur(8px);
+  color: var(--text);
+}
+.nicn:hover { background: var(--glass2); border-color: var(--gb2); }
+.cpill {
+  display: flex; align-items: center; gap: 0.5rem;
+  background: linear-gradient(135deg, var(--bark3), var(--terra), var(--terra2));
+  border: 1px solid rgba(196, 154, 108, 0.4);
+  padding: 8px 18px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 12px; font-weight: 600; letter-spacing: 0.5px;
+  transition: all 0.25s;
+  box-shadow: 0 4px 20px rgba(139, 69, 19, 0.35);
+  color: #fff;
+  font-family: 'Outfit', sans-serif;
+}
+.cpill:hover { transform: translateY(-2px); box-shadow: 0 8px 32px rgba(139, 69, 19, 0.5); }
+.cbadge {
+  background: var(--gold2);
+  color: #1a0a00;
+  border-radius: 50%;
+  width: 18px; height: 18px;
+  font-size: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700;
+}

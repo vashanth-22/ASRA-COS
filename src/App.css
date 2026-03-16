@@ -1,0 +1,11 @@
+.app-root { min-height: 100vh; }
+
+.mesh { position: fixed; inset: 0; z-index: 0; pointer-events: none; }
+.orb { position: absolute; border-radius: 50%; filter: blur(100px); }
+.o1 { width: 700px; height: 700px; background: radial-gradient(circle, rgba(92,53,32,.7), transparent 70%); top: -200px; left: -200px; }
+.o2 { width: 600px; height: 600px; background: radial-gradient(circle, rgba(44,26,14,.9), transparent 70%); bottom: -200px; right: -150px; }
+.o3 { width: 450px; height: 450px; background: radial-gradient(circle, rgba(139,69,19,.3), transparent 70%); top: 40%; left: 45%; }
+.o4 { width: 320px; height: 320px; background: radial-gradient(circle, rgba(74,124,89,.18), transparent 70%); top: 15%; right: 5%; }
+.o5 { width: 280px; height: 280px; background: radial-gradient(circle, rgba(184,134,11,.15), transparent 70%); bottom: 20%; left: 20%; }
+
+main { position: relative; z-index: 1; }
